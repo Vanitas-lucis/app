@@ -1,6 +1,6 @@
 # app
 Uruchomienie aplikacji:\
-Należy uruchomić plik main.py\
+Należy uruchomić plik main.py
 
 Użycie AI:\
 AI zostało wykorzystane do utworzenia przykładowego  pliku GUI gtóry został dopasowany do potrzeb (ale większość roboty i tak odwaliło przy tym AI)
