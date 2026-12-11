@@ -8,7 +8,7 @@ AI zostało wykorzystane do utworzenia przykładowego  pliku GUI gtóry został 
 Testy: 
 Skrypty użyte to przetestowania działania list znajdują się w pliku tests.py 
 
-Dziedziczone metody które pozostały bez modyfikacji: /n
+Dziedziczone metody które pozostały bez modyfikacji:\
 DoublyLinkedList
 -find
 -to_list
